@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sorting Algorithm Visualizer</title>
+        <link rel="stylesheet" href="../static/css/style.css">
+    </head>
+
+    <body>
+
+        <!-- tool bar -->
+        <header>
+
+        <!-- app logo -->
+        <div class="logo">
+            <img src="../static/assets/logo.svg" alt="Sorting Visualizer">
+        </div>
+
+        <!-- algorithm selection -->
+        <div class="algorithm-control">
+            <label for="algorithm">algorithm</label>
+            <select id="algorithm">
+                <option value="bubble">bubble sort</option>
+                <option value="selection">selection sort</option>
+                <option value="merge">merge sort</option>
+                <option value="insertion">insertion sort</option>
+                <option value="heap">heap sort</option>
+            </select>
+        </div>
+
+        <!-- array size -->
+        <div class="array-control">
+            <label for="array-size">array size</label>
+            <input type="range" id="array-size" min="2" max="100" value="50">
+        </div>
+
+        <!-- main controls -->
+        <div class="main-controls">
+            <button id="play-button"><img src="../static/assets/play.svg" alt="Play"></button>
+            <button id="shuffle-button"><img src="../static/assets/shuffle.svg" alt="Shuffle"></button>
+        </div>
+
+        <!-- file controls -->
+        <div class="file-controls">
+            <button id="save-button"><img src="../static/assets/save.svg" alt="Save"></button>
+            <button id="export-button"><img src="../static/assets/export_csv.svg" alt="Export CSV"></button>
+        </div>
+
+        </header>
+
+        <!-- visualizer -->
+        <main>
+
+            <div class="visualization-container" id="visualization-container">
+
+            </div>
+
+        </main>
+
+        <!-- execution info -->
+        <footer>
+
+            <p>
+                <span id="execution-info">
+                    Executing array sort on
+                    <strong id="element-count">0000</strong>
+                    elements using the
+                    <strong id="algorithm-name">NA</strong>
+                    algorithm.
+
+                    <span id="execution-result" hidden>
+                        Execution completed successfully in
+                        <strong id="execution-time">0000ms</strong>
+                        with
+                        <strong id="iteration-count">0000</strong>
+                        iterations.
+                    </span>
+                </span>
+
+                <span id="footer-feedback" hidden></span>
+            </p>
+
+        </footer>
+
+        <script src="../static/js/visualizer.js"></script>
+
+    </body>
+
+</html>

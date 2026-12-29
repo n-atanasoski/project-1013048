@@ -1,0 +1,164 @@
+/* custom fonts */
+@font-face {
+    font-family: 'Helvetica';
+    src: url('../fonts/HelveticaNeueRoman.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Helvetica';
+    src: url('../fonts/HelveticaNeueBold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* general reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* main page layout */
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Helvetica', sans-serif;
+}
+
+/* top toolbar */
+header {
+    height: 143px;
+    background-color: #FF604A;
+    display: flex;
+    align-items: center;
+    padding: 20px 32px;
+    gap: 32px;
+    flex-shrink: 0;
+}
+
+/* application logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    display: block;
+}
+
+/* toolbar controls */
+.algorithm-control,
+.array-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* labels */
+.algorithm-control label,
+.array-control label {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* algorithm selector */
+.algorithm-control select {
+    width: 230px;
+    height: 50px;
+    background-color: #10121C;
+    color: #FEFFF2;
+    border: none;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* array size slider */
+.array-control input {
+    width: 230px;
+    height: 50px;
+    cursor: pointer;
+    accent-color: #10121C;
+}
+
+/* buttons */
+.main-controls,
+.file-controls {
+    display: flex;
+    gap: 16px;
+}
+
+/* button icons */
+.main-controls img,
+.file-controls img {
+    width: 48px;
+    height: 48px;
+    display: block;
+}
+
+/* button appearance */
+.main-controls button,
+.file-controls button {
+    width: 48px;
+    height: 48px;
+    background-color: #10121C;
+    color: #FEFFF2;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* position file controls */
+.file-controls {
+    margin-left: auto;
+}
+
+/* visualization */
+main {
+    flex: 1;
+    min-height: 0;
+}
+.visualization-container {
+    height: 100%;
+    background-color: #10121C;
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+    padding: 10px;
+}
+
+/* individual bar */
+.bar {
+    flex: 1;
+    background-color: #FEFFF2;
+}
+
+/* bar states */
+.bar.comparing {
+    background-color: #FF604A;
+}
+.bar.comparison-partner {
+    background-color: #FFB39F;
+}
+.bar.sorted {
+    background-color: #8FBFA5;
+}
+
+/* execution message */
+footer {
+    height: 40px;
+    background-color: #FEFFF2;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    flex-shrink: 0;
+}
+footer p {
+    font-size: 14px;
+}
